@@ -1,0 +1,506 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		147F72B9F509B2F714C9B546 /* TVtimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FFFA67234851DDE1066E58 /* TVtimerApp.swift */; };
+		199DEB063D10D3152673A733 /* AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF78AA44966B34B073A230BF /* AudioService.swift */; };
+		38DECEE375E0000B5E7F1465 /* TimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 794AA25C81D4E6F7E4239865 /* TimerViewModel.swift */; };
+		68456C68C5D2544B25194E30 /* foghorn.wav in Resources */ = {isa = PBXBuildFile; fileRef = 1B97C94A1D19492972B6D267 /* foghorn.wav */; };
+		713CF8578EB72AB505438D10 /* goalhorn.wav in Resources */ = {isa = PBXBuildFile; fileRef = B9F08FC7F5312445E75F62FF /* goalhorn.wav */; };
+		765582FBFABC20F3D9AF4B30 /* TimerSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC78C5047CE5A735F227086 /* TimerSound.swift */; };
+		76B67E3B5BF90C2A4C5DD7A1 /* PeriodPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50C71144E43692AE0CF8758 /* PeriodPicker.swift */; };
+		856FBD0ADB4CEAE36E5464B2 /* TimerButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50D7C1EE7E5B6A87F708E03 /* TimerButtonStyle.swift */; };
+		87730CB1DF499D576334B67B /* buzzer.wav in Resources */ = {isa = PBXBuildFile; fileRef = 04132FFC607BB83BCA033F35 /* buzzer.wav */; };
+		95268741351248A1AECB98E2 /* TimerViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C86299FF3EAE0D3EC3527AA /* TimerViewModelTests.swift */; };
+		9AD8397BBEBBFF69548D3B65 /* FirstRunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D03DAFB05E8727F7FDFA41B5 /* FirstRunView.swift */; };
+		CD51E2AF6310AF9A5DCB2063 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796E262023AE14B7D01CFAD0 /* SettingsView.swift */; };
+		D1AA00DF91F9E1ACA52106EB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5303F8482A1455A61FC353A9 /* Assets.xcassets */; };
+		D64A8EBB3079B278CA5C1A8D /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA657CF8C289AFFFBD2985C6 /* TimerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A9B58FA881485C0D9536C551 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A5EDC441C1DCE50A979CC12 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A670242F0C09C9A17DA8736B;
+			remoteInfo = MiniStickTimer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04132FFC607BB83BCA033F35 /* buzzer.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = buzzer.wav; sourceTree = "<group>"; };
+		1B97C94A1D19492972B6D267 /* foghorn.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = foghorn.wav; sourceTree = "<group>"; };
+		30DD491ECA5C55DA65E4BE50 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3C86299FF3EAE0D3EC3527AA /* TimerViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModelTests.swift; sourceTree = "<group>"; };
+		5303F8482A1455A61FC353A9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		583FA2C2C02053AFE185F44D /* MiniStickTimerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MiniStickTimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		794AA25C81D4E6F7E4239865 /* TimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModel.swift; sourceTree = "<group>"; };
+		796E262023AE14B7D01CFAD0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A1FFFA67234851DDE1066E58 /* TVtimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVtimerApp.swift; sourceTree = "<group>"; };
+		B9F08FC7F5312445E75F62FF /* goalhorn.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = goalhorn.wav; sourceTree = "<group>"; };
+		BCC78C5047CE5A735F227086 /* TimerSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerSound.swift; sourceTree = "<group>"; };
+		D03DAFB05E8727F7FDFA41B5 /* FirstRunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstRunView.swift; sourceTree = "<group>"; };
+		DA657CF8C289AFFFBD2985C6 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		E50C71144E43692AE0CF8758 /* PeriodPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeriodPicker.swift; sourceTree = "<group>"; };
+		E50D7C1EE7E5B6A87F708E03 /* TimerButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerButtonStyle.swift; sourceTree = "<group>"; };
+		EF78AA44966B34B073A230BF /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioService.swift; sourceTree = "<group>"; };
+		F7DC8971BD81B834E7460CF1 /* MiniStickTimer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MiniStickTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1E8446D07F03A13373575B40 /* MiniStickTimer */ = {
+			isa = PBXGroup;
+			children = (
+				30DD491ECA5C55DA65E4BE50 /* Info.plist */,
+				8CFEE7C445960991EB20017C /* App */,
+				79B4BBEB8D21EDC204D3BA06 /* Resources */,
+				523E57B1B6ED4A2A3103AD6D /* Services */,
+				FE08A97E35CCF44129BB8897 /* ViewModels */,
+				4578C9E4C21E6B3EAC5A066B /* Views */,
+			);
+			path = MiniStickTimer;
+			sourceTree = "<group>";
+		};
+		4578C9E4C21E6B3EAC5A066B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D03DAFB05E8727F7FDFA41B5 /* FirstRunView.swift */,
+				E50C71144E43692AE0CF8758 /* PeriodPicker.swift */,
+				796E262023AE14B7D01CFAD0 /* SettingsView.swift */,
+				E50D7C1EE7E5B6A87F708E03 /* TimerButtonStyle.swift */,
+				DA657CF8C289AFFFBD2985C6 /* TimerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		523E57B1B6ED4A2A3103AD6D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				EF78AA44966B34B073A230BF /* AudioService.swift */,
+				BCC78C5047CE5A735F227086 /* TimerSound.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		58C68481E26EFEF71D19E372 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				04132FFC607BB83BCA033F35 /* buzzer.wav */,
+				1B97C94A1D19492972B6D267 /* foghorn.wav */,
+				B9F08FC7F5312445E75F62FF /* goalhorn.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		79B4BBEB8D21EDC204D3BA06 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5303F8482A1455A61FC353A9 /* Assets.xcassets */,
+				58C68481E26EFEF71D19E372 /* Sounds */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8CFEE7C445960991EB20017C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A1FFFA67234851DDE1066E58 /* TVtimerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		937B253B9569BCFE9A580C36 = {
+			isa = PBXGroup;
+			children = (
+				1E8446D07F03A13373575B40 /* MiniStickTimer */,
+				CAF55634512898B0100F3E1B /* MiniStickTimerTests */,
+				C086A525FFFDF3C98C1B701E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C086A525FFFDF3C98C1B701E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F7DC8971BD81B834E7460CF1 /* MiniStickTimer.app */,
+				583FA2C2C02053AFE185F44D /* MiniStickTimerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CAF55634512898B0100F3E1B /* MiniStickTimerTests */ = {
+			isa = PBXGroup;
+			children = (
+				3C86299FF3EAE0D3EC3527AA /* TimerViewModelTests.swift */,
+			);
+			path = MiniStickTimerTests;
+			sourceTree = "<group>";
+		};
+		FE08A97E35CCF44129BB8897 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				794AA25C81D4E6F7E4239865 /* TimerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		910295E03B462DBE7842482F /* MiniStickTimerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 907407468E9D30CB483CA092 /* Build configuration list for PBXNativeTarget "MiniStickTimerTests" */;
+			buildPhases = (
+				154D837B070FD52DD9388FBD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5C6D97FFA491B021B94F6ED5 /* PBXTargetDependency */,
+			);
+			name = MiniStickTimerTests;
+			packageProductDependencies = (
+			);
+			productName = MiniStickTimerTests;
+			productReference = 583FA2C2C02053AFE185F44D /* MiniStickTimerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A670242F0C09C9A17DA8736B /* MiniStickTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4964F7B4BCA0C6E337E3481E /* Build configuration list for PBXNativeTarget "MiniStickTimer" */;
+			buildPhases = (
+				BDD05DBBCF559EC416208026 /* Sources */,
+				F8AC5690CC1EC8DE86872A6C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MiniStickTimer;
+			packageProductDependencies = (
+			);
+			productName = MiniStickTimer;
+			productReference = F7DC8971BD81B834E7460CF1 /* MiniStickTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A5EDC441C1DCE50A979CC12 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A670242F0C09C9A17DA8736B = {
+						DevelopmentTeam = 39TR64LSTM;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8D92D6D545F06AC49C1D7F9A /* Build configuration list for PBXProject "MiniStickTimer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 937B253B9569BCFE9A580C36;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C086A525FFFDF3C98C1B701E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A670242F0C09C9A17DA8736B /* MiniStickTimer */,
+				910295E03B462DBE7842482F /* MiniStickTimerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F8AC5690CC1EC8DE86872A6C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1AA00DF91F9E1ACA52106EB /* Assets.xcassets in Resources */,
+				87730CB1DF499D576334B67B /* buzzer.wav in Resources */,
+				68456C68C5D2544B25194E30 /* foghorn.wav in Resources */,
+				713CF8578EB72AB505438D10 /* goalhorn.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		154D837B070FD52DD9388FBD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95268741351248A1AECB98E2 /* TimerViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDD05DBBCF559EC416208026 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				199DEB063D10D3152673A733 /* AudioService.swift in Sources */,
+				9AD8397BBEBBFF69548D3B65 /* FirstRunView.swift in Sources */,
+				76B67E3B5BF90C2A4C5DD7A1 /* PeriodPicker.swift in Sources */,
+				CD51E2AF6310AF9A5DCB2063 /* SettingsView.swift in Sources */,
+				147F72B9F509B2F714C9B546 /* TVtimerApp.swift in Sources */,
+				856FBD0ADB4CEAE36E5464B2 /* TimerButtonStyle.swift in Sources */,
+				765582FBFABC20F3D9AF4B30 /* TimerSound.swift in Sources */,
+				D64A8EBB3079B278CA5C1A8D /* TimerView.swift in Sources */,
+				38DECEE375E0000B5E7F1465 /* TimerViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5C6D97FFA491B021B94F6ED5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A670242F0C09C9A17DA8736B /* MiniStickTimer */;
+			targetProxy = A9B58FA881485C0D9536C551 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7424A06AC2ACAD1457E8F20C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		7C7132CFA204376E3BF19CAE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 39TR64LSTM;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MiniStickTimer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ministicktimer.app;
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+		8FF4E1FB743A3A9D52451F81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ministicktimer.MiniStickTimerTests;
+				SDKROOT = appletvos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MiniStickTimer.app/MiniStickTimer";
+			};
+			name = Debug;
+		};
+		A6316B0BDE6756BBB9DF1883 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 39TR64LSTM;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MiniStickTimer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ministicktimer.app;
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		ADCF647F0397B838314DF4C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		CAD430A06EB21C854871055A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ministicktimer.MiniStickTimerTests;
+				SDKROOT = appletvos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MiniStickTimer.app/MiniStickTimer";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4964F7B4BCA0C6E337E3481E /* Build configuration list for PBXNativeTarget "MiniStickTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6316B0BDE6756BBB9DF1883 /* Debug */,
+				7C7132CFA204376E3BF19CAE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8D92D6D545F06AC49C1D7F9A /* Build configuration list for PBXProject "MiniStickTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADCF647F0397B838314DF4C3 /* Debug */,
+				7424A06AC2ACAD1457E8F20C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		907407468E9D30CB483CA092 /* Build configuration list for PBXNativeTarget "MiniStickTimerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FF4E1FB743A3A9D52451F81 /* Debug */,
+				CAD430A06EB21C854871055A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A5EDC441C1DCE50A979CC12 /* Project object */;
+}

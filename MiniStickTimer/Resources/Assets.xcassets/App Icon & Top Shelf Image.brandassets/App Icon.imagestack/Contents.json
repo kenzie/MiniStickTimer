@@ -1,0 +1,17 @@
+{
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "layers" : [
+    {
+      "filename" : "Layer2.imagestacklayer"
+    },
+    {
+      "filename" : "Layer1.imagestacklayer"
+    },
+    {
+      "filename" : "Layer0.imagestacklayer"
+    }
+  ]
+}

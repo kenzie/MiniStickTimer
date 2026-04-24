@@ -1,0 +1,37 @@
+name: MiniStickTimer
+options:
+  bundleIdPrefix: com.ministicktimer
+  deploymentTarget:
+    tvOS: "26.0"
+  xcodeVersion: "16.0"
+
+targets:
+  MiniStickTimer:
+    type: application
+    platform: tvOS
+    sources:
+      - MiniStickTimer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ministicktimer.app
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "3"
+        SUPPORTED_PLATFORMS: "appletvos appletvsimulator"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: false
+        INFOPLIST_FILE: MiniStickTimer/Info.plist
+        GENERATE_INFOPLIST_FILE: false
+        DEVELOPMENT_TEAM: 39TR64LSTM
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: MiniStickTimer/Info.plist
+
+  MiniStickTimerTests:
+    type: bundle.unit-test
+    platform: tvOS
+    sources:
+      - MiniStickTimerTests
+    dependencies:
+      - target: MiniStickTimer
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"
