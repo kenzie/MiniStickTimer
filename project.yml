@@ -1,6 +1,6 @@
 name: MiniStickTimer
 options:
-  bundleIdPrefix: com.ministicktimer
+  bundleIdPrefix: com.route19
   deploymentTarget:
     tvOS: "26.0"
   xcodeVersion: "16.0"
@@ -13,7 +13,7 @@ targets:
       - MiniStickTimer
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.ministicktimer.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.route19.ministicktimer
         SWIFT_VERSION: "5.9"
         TARGETED_DEVICE_FAMILY: "3"
         SUPPORTED_PLATFORMS: "appletvos appletvsimulator"
